@@ -27,7 +27,9 @@ const ContactSection = () => {
                 <div>
                   <h3 className="font-bold text-xl mb-1">Call Us</h3>
                   <p className="text-primary-foreground/90 text-lg">0315-9210046</p>
-                  <p className="text-primary-foreground/70 text-sm">Tap to call now</p>
+                  <p className="text-primary-foreground/70 text-sm">​Check Number After Tap 
+0315-9210046 
+          </p>
                 </div>
               </div>
             </a>
