@@ -57,8 +57,8 @@ const ContactSection = () => {
                 <p className="text-muted-foreground">10:00 AM - 10:00 PM</p>
               </div>
               <div className="p-4 bg-card border border-border">
-                <p className="font-semibold text-foreground mb-1">​Friday </p>
-                <p className="text-muted-foreground">2:00 PM - 8:00 PM</p>
+                <p className="font-semibold text-foreground mb-1">​Friday holiday</p>
+                <p className="text-muted-foreground">0:00 PM - 0:00 PM</p>
               </div>
             </div>
             <p className="text-muted-foreground mt-4 text-sm">
