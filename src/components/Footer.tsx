@@ -1,12 +1,9 @@
 import { MapPin, Phone, MessageCircle } from 'lucide-react';
-
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   const phoneNumber = '+923001234567';
   const whatsappLink = `https://wa.me/${phoneNumber.replace('+', '')}`;
-
-  return (
-    <footer className="bg-foreground text-background py-12">
+  return <footer className="bg-foreground text-background py-12">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
@@ -58,21 +55,13 @@ const Footer = () => {
                 <span className="text-background/70">Main Malir Tanki Road, Karachi</span>
               </li>
               <li>
-                <a
-                  href={`tel:${phoneNumber}`}
-                  className="flex items-center gap-2 text-sm text-background/70 hover:text-secondary transition-colors"
-                >
+                <a href={`tel:${phoneNumber}`} className="flex items-center gap-2 text-sm text-background/70 hover:text-secondary transition-colors">
                   <Phone className="w-4 h-4 text-secondary" />
-                  <span>0300-1234567</span>
+                  <span>​0345-2733796</span>
                 </a>
               </li>
               <li>
-                <a
-                  href={whatsappLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-sm text-background/70 hover:text-secondary transition-colors"
-                >
+                <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-background/70 hover:text-secondary transition-colors">
                   <MessageCircle className="w-4 h-4 text-secondary" />
                   <span>WhatsApp Us</span>
                 </a>
@@ -87,8 +76,6 @@ const Footer = () => {
           </p>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 };
-
 export default Footer;
