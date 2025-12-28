@@ -24,7 +24,7 @@ const LocationSection = () => {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-foreground mb-2">Our Address</h3>
-                <p className="text-lg text-foreground">Qadeeri Electronic,Main Malir Tanki Road</p>
+                <p className="text-lg text-foreground">Qadeeri Electronics,Main Malir Tanki Road</p>
                 <p className="text-muted-foreground">Karachi, Pakistan</p>
               </div>
             </div>
