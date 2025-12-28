@@ -53,11 +53,11 @@ const ContactSection = () => {
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="p-4 bg-card border border-border">
-                <p className="font-semibold text-foreground mb-1">Monday - Saturday</p>
-                <p className="text-muted-foreground">10:00 AM - 9:00 PM</p>
+                <p className="font-semibold text-foreground mb-1">Monday - Sunday</p>
+                <p className="text-muted-foreground">10:00 AM - 10:00 PM</p>
               </div>
               <div className="p-4 bg-card border border-border">
-                <p className="font-semibold text-foreground mb-1">Sunday</p>
+                <p className="font-semibold text-foreground mb-1">​Friday </p>
                 <p className="text-muted-foreground">2:00 PM - 8:00 PM</p>
               </div>
             </div>
