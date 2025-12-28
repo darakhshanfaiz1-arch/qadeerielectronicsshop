@@ -62,7 +62,7 @@ const LocationSection = () => {
 
           <div className="bg-foreground text-background p-8 flex flex-col justify-center">
             <div className="relative">
-              <div className="absolute -top-4 -left-4 w-16 h-16 border-2 border-secondary" />
+              <div className="absolute -top-4 -left-4 w-16 h-16 border-[#251604] opacity-5 rounded-none shadow-none border-none border-0" />
               <h3 className="text-2xl md:text-3xl font-bold mb-6">
                 Easy to Find, Hard to Forget
               </h3>
