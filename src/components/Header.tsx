@@ -44,7 +44,7 @@ const Header = () => {
               <span>0345-2733796</span>
             </a>
             <Button asChild className="hidden sm:inline-flex">
-              <a href="#contact">Visit Shop</a>
+              <a href="https://maps.app.goo.gl/rY58EvPkq4tTaKz49">Visit Shop</a>
             </Button>
             <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="lg:hidden p-2" aria-label="Toggle menu">
               {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
