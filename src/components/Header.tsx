@@ -23,7 +23,7 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           <a href="#" className="flex items-center gap-2">
-            <div className="w-10 h-10 bg-primary flex items-center justify-center">
+            <div className="w-10 h-10 flex items-center justify-center border-solid bg-[#05558f]">
               <span className="text-primary-foreground font-bold text-xl">Q</span>
             </div>
             <div className="hidden sm:block">
