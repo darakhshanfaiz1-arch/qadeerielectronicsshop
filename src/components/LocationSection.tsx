@@ -1,12 +1,8 @@
 import { MapPin, Navigation, Building2, Landmark } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-
 const LocationSection = () => {
-  const googleMapsUrl =
-    'https://www.google.com/maps/search/?api=1&query=Main+Malir+Tanki+Road+Karachi';
-
-  return (
-    <section id="location" className="py-20 bg-muted/30">
+  const googleMapsUrl = 'https://www.google.com/maps/search/?api=1&query=Main+Malir+Tanki+Road+Karachi';
+  return <section id="location" className="py-20 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="inline-block text-primary font-semibold mb-3">
@@ -28,7 +24,7 @@ const LocationSection = () => {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-foreground mb-2">Our Address</h3>
-                <p className="text-lg text-foreground">Main Malir Tanki Road</p>
+                <p className="text-lg text-foreground">Qadeeri Electronic,Main Malir Tanki Road</p>
                 <p className="text-muted-foreground">Karachi, Pakistan</p>
               </div>
             </div>
@@ -92,8 +88,6 @@ const LocationSection = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default LocationSection;
