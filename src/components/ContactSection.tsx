@@ -1,9 +1,16 @@
-import { Phone, MessageCircle, Clock, Mail } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { Phone, MessageCircle, Clock } from "lucide-react";
+
 const ContactSection = () => {
-  const phoneNumber = '+923001234567';
-  const whatsappLink = `https://wa.me/${phoneNumber.replace('+', '')}`;
-  return <section id="contact" className="py-20 bg-card">
+  const callNumberDisplay = "0315-9210046";
+  const callNumberTel = "+923159210046";
+
+  const whatsappNumberDisplay = "0345-2733796";
+  const whatsappNumberWa = "+923452733796";
+
+  const whatsappLink = `https://wa.me/${whatsappNumberWa.replace("+", "")}`;
+
+  return (
+    <section id="contact" className="py-20 bg-card">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
@@ -19,29 +26,35 @@ const ContactSection = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
-            <a href={`tel:${phoneNumber}`} className="group p-6 bg-primary text-primary-foreground hover:opacity-90 transition-opacity">
+            <a
+              href={`tel:${callNumberTel}`}
+              className="group p-6 bg-primary text-primary-foreground hover:opacity-90 transition-opacity"
+            >
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 bg-primary-foreground/20 flex items-center justify-center">
                   <Phone className="w-8 h-8" />
                 </div>
                 <div>
                   <h3 className="font-bold text-xl mb-1">Call Us</h3>
-                  <p className="text-primary-foreground/90 text-lg">0315-9210046</p>
-                  <p className="text-primary-foreground/70 text-sm">​Check Number After Tap 
-0315-9210046 
-          </p>
+                  <p className="text-primary-foreground/90 text-lg">{callNumberDisplay}</p>
+                  <p className="text-primary-foreground/70 text-sm">Check Number After Tap</p>
                 </div>
               </div>
             </a>
 
-            <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="group p-6 bg-accent text-accent-foreground hover:opacity-90 transition-opacity">
+            <a
+              href={whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group p-6 bg-accent text-accent-foreground hover:opacity-90 transition-opacity"
+            >
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 bg-accent-foreground/20 flex items-center justify-center">
                   <MessageCircle className="w-8 h-8" />
                 </div>
                 <div>
                   <h3 className="font-bold text-xl mb-1">WhatsApp</h3>
-                  <p className="text-accent-foreground/90 text-lg">​0345-2733796</p>
+                  <p className="text-accent-foreground/90 text-lg">{whatsappNumberDisplay}</p>
                   <p className="text-accent-foreground/70 text-sm">Message us anytime</p>
                 </div>
               </div>
@@ -69,6 +82,7 @@ const ContactSection = () => {
           </div>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
 export default ContactSection;
