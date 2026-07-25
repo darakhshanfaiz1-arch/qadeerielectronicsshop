@@ -2,24 +2,30 @@ import Header from '@/components/Header';
 import HeroSection from '@/components/HeroSection';
 import AboutSection from '@/components/AboutSection';
 import ProductsSection from '@/components/ProductsSection';
+import BrandsSection from '@/components/BrandsSection';
 import WhyChooseUsSection from '@/components/WhyChooseUsSection';
 import LocationSection from '@/components/LocationSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
+import ScrollProgress from '@/components/ScrollProgress';
+import BackToTop from '@/components/BackToTop';
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background animate-fade-in">
+      <ScrollProgress />
       <Header />
       <main>
         <HeroSection />
         <AboutSection />
         <ProductsSection />
+        <BrandsSection />
         <WhyChooseUsSection />
         <LocationSection />
         <ContactSection />
       </main>
       <Footer />
+      <BackToTop />
     </div>
   );
 };
