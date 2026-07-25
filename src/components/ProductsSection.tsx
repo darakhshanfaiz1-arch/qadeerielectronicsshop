@@ -6,16 +6,12 @@ import {
   Wind,
   Shirt,
   WashingMachine,
-  Cookie,
+  Microwave,
+  CookingPot,
   Utensils,
-  Cooking,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
-import { Cookie as CookieIcon } from 'lucide-react';
 import Reveal from './Reveal';
-
-// Some icons above may not exist in lucide; use safe fallbacks.
-import { Microwave, CookingPot, Iron } from 'lucide-react';
 
 type Product = { icon: LucideIcon; name: string; description: string };
 
@@ -25,7 +21,7 @@ const products: Product[] = [
   { icon: Zap, name: 'Electric Geysers', description: 'Durable electric geysers with reliable heating performance.' },
   { icon: Fan, name: 'Ceiling Fans', description: 'Elegant, energy-efficient ceiling fans from trusted brands.' },
   { icon: Wind, name: 'Exhaust Fans', description: 'Strong airflow exhaust fans for kitchens and bathrooms.' },
-  { icon: Iron, name: 'Electric Irons', description: 'Precise, long-lasting irons for effortless daily use.' },
+  { icon: Shirt, name: 'Electric Irons', description: 'Precise, long-lasting irons for effortless daily use.' },
   { icon: WashingMachine, name: 'Washing Machines', description: 'Automatic & semi-automatic machines built to last.' },
   { icon: Microwave, name: 'Built-in Ovens', description: 'Premium built-in ovens for modern modular kitchens.' },
   { icon: CookingPot, name: 'Built-in Hobs', description: 'Sleek built-in hobs with precision flame control.' },
