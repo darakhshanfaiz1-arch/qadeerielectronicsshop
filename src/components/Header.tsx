@@ -1,6 +1,7 @@
-import { Phone, MapPin, Menu, X } from 'lucide-react';
+import { Phone, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useState } from 'react';
+import logoAsset from '@/assets/qadeeri-logo.png.asset.json';
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const navLinks = [{
@@ -22,14 +23,12 @@ const Header = () => {
   return <header className="fixed top-0 left-0 right-0 z-50 bg-card/95 backdrop-blur-sm border-b border-border">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
-          <a href="#" className="flex items-center gap-2">
-            <div className="w-10 h-10 flex items-center justify-center border-solid bg-[#05558f]">
-              <span className="text-primary-foreground font-bold text-xl">Q</span>
-            </div>
-            <div className="hidden sm:block">
-              <h1 className="font-bold text-lg leading-tight text-foreground">Qadeeri</h1>
-              <p className="text-xs text-muted-foreground -mt-1">Electronics</p>
-            </div>
+          <a href="#" className="flex items-center gap-2 group">
+            <img
+              src={logoAsset.url}
+              alt="Qadeeri Electronics logo"
+              className="h-10 md:h-12 w-auto transition-transform duration-500 group-hover:scale-105"
+            />
           </a>
 
           <nav className="hidden lg:flex items-center gap-8">

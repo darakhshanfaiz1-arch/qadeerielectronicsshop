@@ -1,5 +1,6 @@
 import { MapPin, Phone, MessageCircle, Mail, Facebook, Instagram, Wrench, Truck, ShieldCheck, Headphones, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import logoAsset from '@/assets/qadeeri-logo.png.asset.json';
 
 const TikTokIcon = ({ className = '' }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
