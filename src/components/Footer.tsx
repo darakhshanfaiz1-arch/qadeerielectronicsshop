@@ -1,5 +1,6 @@
 import { MapPin, Phone, MessageCircle, Mail, Facebook, Instagram, Wrench, Truck, ShieldCheck, Headphones, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import logoAsset from '@/assets/qadeeri-logo.png.asset.json';
 
 const TikTokIcon = ({ className = '' }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
@@ -50,15 +51,11 @@ const Footer = () => {
           {/* About */}
           <div className="animate-fade-in">
             <Link to="/" className="group inline-flex items-center gap-3">
-              <div className="relative flex h-11 w-11 items-center justify-center bg-[#05558f] transition-transform duration-500 group-hover:rotate-3 group-hover:scale-105">
-                <span className="font-serif text-2xl font-bold text-primary-foreground">Q</span>
-                <span className="absolute inset-0 border border-secondary/40 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
-              </div>
-              <div>
-                <h3 className="font-serif text-xl font-semibold tracking-tight">Qadeeri Electronics</h3>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-background/60">Trusted since day one</p>
+              <div className="relative rounded-md bg-background/95 p-2 transition-transform duration-500 group-hover:scale-105">
+                <img src={logoAsset.url} alt="Qadeeri Electronics" className="h-12 w-auto" />
               </div>
             </Link>
+            <p className="mt-3 text-[11px] uppercase tracking-[0.25em] text-background/60">Trusted since day one</p>
             <p className="mt-5 text-sm leading-relaxed text-background/70">
               A family-run electronics destination in Karachi, curating quality home appliances from the brands you trust — at prices that feel fair.
             </p>
