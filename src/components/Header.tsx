@@ -11,6 +11,9 @@ const Header = () => {
     href: '#products',
     label: 'Products'
   }, {
+    href: '#brands',
+    label: 'Brands'
+  }, {
     href: '#why-us',
     label: 'Why Choose Us'
   }, {

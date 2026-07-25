@@ -16,6 +16,7 @@ const Footer = () => {
   const quickLinks = [
     { href: '#about', label: 'About Us' },
     { href: '#products', label: 'Products' },
+    { href: '#brands', label: 'Brands' },
     { href: '#why-us', label: 'Why Choose Us' },
     { href: '#location', label: 'Location' },
     { href: '#contact', label: 'Contact' },

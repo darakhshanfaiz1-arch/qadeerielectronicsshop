@@ -1,4 +1,5 @@
 import { Shield, Heart, ThumbsUp, Users } from 'lucide-react';
+import AnimatedCounter from './AnimatedCounter';
 
 const AboutSection = () => {
   const values = [
@@ -75,15 +76,15 @@ const AboutSection = () => {
                 </p>
                 <div className="grid grid-cols-2 gap-6">
                   <div>
-                    <p className="text-4xl font-bold">500+</p>
+                    <p className="text-4xl font-bold"><AnimatedCounter end={500} suffix="+" /></p>
                     <p className="text-sm text-primary-foreground/80">Happy Customers</p>
                   </div>
                   <div>
-                    <p className="text-4xl font-bold">50+</p>
+                    <p className="text-4xl font-bold"><AnimatedCounter end={50} suffix="+" /></p>
                     <p className="text-sm text-primary-foreground/80">Product Varieties</p>
                   </div>
                   <div>
-                    <p className="text-4xl font-bold">10+</p>
+                    <p className="text-4xl font-bold"><AnimatedCounter end={10} suffix="+" /></p>
                     <p className="text-sm text-primary-foreground/80">Trusted Brands</p>
                   </div>
                   <div>
