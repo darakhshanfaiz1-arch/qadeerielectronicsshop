@@ -1,11 +1,13 @@
-import { 
-  BadgePercent, 
-  Headphones, 
-  Award, 
-  Truck, 
-  Shield, 
-  Clock 
+import {
+  BadgePercent,
+  Headphones,
+  Award,
+  Truck,
+  Shield,
+  Clock,
 } from 'lucide-react';
+import Reveal from './Reveal';
+import TiltCard from './TiltCard';
 
 const WhyChooseUsSection = () => {
   const reasons = [
@@ -13,19 +15,19 @@ const WhyChooseUsSection = () => {
       icon: BadgePercent,
       title: 'Affordable Prices',
       description:
-        'We offer competitive prices on all our products. Quality home appliances that fit your budget.',
+        'Competitive pricing on every product — genuine home appliances that comfortably fit your budget.',
     },
     {
       icon: Award,
       title: 'Good Quality Products',
       description:
-        'We only stock genuine products from reputable brands. No compromise on quality.',
+        'We only stock genuine products from reputable brands. No compromise on quality, ever.',
     },
     {
       icon: Headphones,
       title: 'Friendly Support',
       description:
-        'Our staff provides personalized guidance to help you choose the right appliance for your needs.',
+        'Personalised guidance from our staff to help you choose the right appliance for your needs.',
     },
     {
       icon: Shield,
@@ -37,54 +39,54 @@ const WhyChooseUsSection = () => {
       icon: Truck,
       title: 'After-Sale Help',
       description:
-        'We don\'t disappear after the sale. Need help? We\'re here for you.',
+        "We don't disappear after the sale — delivery, installation support and warranty help included.",
     },
     {
       icon: Clock,
       title: 'Multiple Brands',
       description:
-        'Choose from a variety of trusted brands. Find the perfect match for your home.',
+        'Choose from a wide range of trusted local and imported brands under one roof.',
     },
   ];
 
   return (
-    <section id="why-us" className="py-20 bg-card">
-      <div className="container mx-auto px-4">
-        <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="inline-block text-primary font-semibold mb-3">
+    <section id="why-us" className="relative overflow-hidden py-24 md:py-32">
+      <div className="mesh-bg pointer-events-none absolute inset-0 opacity-60" />
+      <div className="container relative mx-auto px-4">
+        <Reveal className="mx-auto mb-16 max-w-2xl text-center">
+          <span className="mb-4 inline-block rounded-full border border-primary/25 bg-primary/5 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
             Why Choose Us
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
+          <h2 className="mb-5 text-3xl font-bold leading-tight tracking-tight text-foreground md:text-[2.75rem]">
             The Qadeeri Electronics Difference
           </h2>
-          <p className="text-muted-foreground text-lg">
-            We're not just another electronics store. Here's what makes us special.
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            We're not just another electronics store. Here's what makes shopping with us different.
           </p>
-        </div>
+        </Reveal>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {reasons.map((reason, index) => (
-            <div
-              key={reason.title}
-              className="relative p-6 bg-muted/30 border border-border group hover:bg-primary hover:border-primary transition-all duration-300"
-            >
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-primary group-hover:bg-primary-foreground flex items-center justify-center flex-shrink-0 transition-colors duration-300">
-                  <reason.icon className="w-6 h-6 text-primary-foreground group-hover:text-primary transition-colors duration-300" />
-                </div>
-                <div>
-                  <h3 className="font-semibold text-foreground group-hover:text-primary-foreground text-lg mb-2 transition-colors duration-300">
-                    {reason.title}
-                  </h3>
-                  <p className="text-muted-foreground group-hover:text-primary-foreground/80 transition-colors duration-300">
-                    {reason.description}
-                  </p>
-                </div>
-              </div>
-              <div className="absolute top-4 right-4 text-6xl font-bold text-muted/50 group-hover:text-primary-foreground/10 transition-colors duration-300">
-                {String(index + 1).padStart(2, '0')}
-              </div>
-            </div>
+            <Reveal key={reason.title} delay={index * 80} variant="blur">
+              <TiltCard intensity={5} className="h-full">
+                <article className="gradient-border relative h-full overflow-hidden rounded-2xl border border-border/70 bg-card/80 p-8 shadow-soft backdrop-blur-sm transition-shadow duration-500 hover:shadow-elegant">
+                  <span className="pointer-events-none absolute right-5 top-4 font-serif text-6xl font-bold text-muted/60 transition-colors duration-500 group-hover:text-primary/10">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <div className="relative flex items-start gap-5">
+                    <div className="flex h-13 w-13 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-accent p-3.5 text-primary-foreground shadow-glow transition-transform duration-500 group-hover:-translate-y-1 group-hover:scale-105">
+                      <reason.icon className="h-6 w-6" />
+                    </div>
+                    <div>
+                      <h3 className="mb-2 text-lg font-semibold tracking-tight text-foreground transition-colors duration-300 group-hover:text-primary">
+                        {reason.title}
+                      </h3>
+                      <p className="leading-relaxed text-muted-foreground">{reason.description}</p>
+                    </div>
+                  </div>
+                </article>
+              </TiltCard>
+            </Reveal>
           ))}
         </div>
       </div>

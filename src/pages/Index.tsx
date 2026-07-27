@@ -9,10 +9,12 @@ import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 import ScrollProgress from '@/components/ScrollProgress';
 import BackToTop from '@/components/BackToTop';
+import LoadingScreen from '@/components/LoadingScreen';
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background animate-fade-in">
+      <LoadingScreen />
       <ScrollProgress />
       <Header />
       <main>
