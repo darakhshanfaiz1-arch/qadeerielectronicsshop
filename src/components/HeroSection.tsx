@@ -55,7 +55,7 @@ const HeroSection = () => {
           ref={imgRef}
           src={heroImage}
           alt="Interior of the Qadeeri Electronics showroom in Karachi"
-          fetchPriority="high"
+          {...{ fetchpriority: "high" }}
           decoding="async"
           className="h-full w-full scale-[1.08] object-cover will-change-transform"
         />
