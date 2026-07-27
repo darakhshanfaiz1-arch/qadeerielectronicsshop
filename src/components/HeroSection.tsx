@@ -60,7 +60,7 @@ const HeroSection = () => {
           className="h-full w-full scale-[1.08] object-cover will-change-transform"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/78 to-foreground/25" />
-        <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 via-transparent to-foreground/30" />
       </div>
 
       {/* Animated glow + floating decorative elements */}
