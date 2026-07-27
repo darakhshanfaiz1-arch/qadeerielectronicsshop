@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { Phone, MapPin, ArrowRight, ShieldCheck, Sparkles, MouseIcon } from 'lucide-react';
+import { Phone, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
 import heroImage from '@/assets/hero-store.jpg';
 import { useEffect, useRef } from 'react';
 
