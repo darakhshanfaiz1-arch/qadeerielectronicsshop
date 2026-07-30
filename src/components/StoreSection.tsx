@@ -48,7 +48,7 @@ const StoreSection = () => {
                       alt={photo.alt}
                       loading="lazy"
                       decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-110"
+                      className="h-full w-full object-cover transition-transform [transition-duration:1200ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] group-hover:scale-110"
                     />
                   </div>
                   <figcaption className="p-7">
