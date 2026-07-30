@@ -1,11 +1,12 @@
 import { Button } from '@/components/ui/button';
 import { Phone, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
-import heroImage from '@/assets/hero-store.jpg';
+import shopExterior from '@/assets/shop-exterior.jpg.asset.json';
 import { useEffect, useRef } from 'react';
 
 const HeroSection = () => {
   const layerRef = useRef<HTMLDivElement>(null);
-  const imgRef = useRef<HTMLImageElement>(null);
+  const imgRef = useRef<HTMLDivElement>(null);
+
 
   // Mouse parallax (pointer-fine only) + gentle scroll parallax
   useEffect(() => {
