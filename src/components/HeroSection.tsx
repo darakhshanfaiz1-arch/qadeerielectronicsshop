@@ -62,8 +62,9 @@ const HeroSection = () => {
             className="h-full w-full animate-ken-burns object-cover motion-reduce:animate-none"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/80 to-foreground/35" />
-        <div className="absolute inset-0 bg-gradient-to-t from-foreground/75 via-transparent to-foreground/35" />
+        <div className="absolute inset-0 bg-gradient-to-r from-foreground/85 via-foreground/60 to-foreground/25" />
+        <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 via-transparent to-foreground/30" />
+
       </div>
 
 
