@@ -77,7 +77,8 @@ const HeroSection = () => {
       </div>
 
       <div className="container relative z-10 mx-auto px-4">
-        <div className="max-w-3xl">
+        <div className="max-w-3xl animate-fade-in rounded-3xl border border-background/15 bg-foreground/25 p-6 shadow-elegant backdrop-blur-xl sm:p-9 md:p-11">
+
           <div className="glass-dark mb-7 inline-flex animate-blur-in items-center gap-2 rounded-full px-4 py-2 text-background">
             <MapPin className="h-4 w-4 text-secondary" />
             <span className="text-xs font-medium tracking-[0.14em] uppercase">
