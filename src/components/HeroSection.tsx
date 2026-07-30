@@ -52,18 +52,20 @@ const HeroSection = () => {
       className="noise-overlay relative flex min-h-[100svh] items-center overflow-hidden pt-24 md:pt-28"
     >
       {/* Cinematic backdrop */}
-      <div className="absolute inset-0 z-0">
-        <img
-          ref={imgRef}
-          src={heroImage}
-          alt="Interior of the Qadeeri Electronics showroom in Karachi"
-          {...{ fetchpriority: "high" }}
-          decoding="async"
-          className="h-full w-full scale-[1.08] object-cover will-change-transform"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/78 to-foreground/25" />
-        <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 via-transparent to-foreground/30" />
+      <div className="absolute inset-0 z-0 overflow-hidden">
+        <div ref={imgRef} className="h-full w-full will-change-transform">
+          <img
+            src={shopExterior.url}
+            alt="Qadeeri Electronics shop exterior on Main Malir Tanki Road, Karachi"
+            {...{ fetchpriority: 'high' }}
+            decoding="async"
+            className="h-full w-full animate-ken-burns object-cover motion-reduce:animate-none"
+          />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/80 to-foreground/35" />
+        <div className="absolute inset-0 bg-gradient-to-t from-foreground/75 via-transparent to-foreground/35" />
       </div>
+
 
       {/* Animated glow + floating decorative elements */}
       <div ref={layerRef} className="pointer-events-none absolute inset-0 z-[1] will-change-transform">
