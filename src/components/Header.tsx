@@ -6,7 +6,9 @@ import { useActiveSection } from '@/hooks/use-active-section';
 
 const navLinks = [
   { href: '#about', id: 'about', label: 'About Us' },
+  { href: '#store', id: 'store', label: 'Our Store' },
   { href: '#products', id: 'products', label: 'Products' },
+
   { href: '#brands', id: 'brands', label: 'Brands' },
   { href: '#why-us', id: 'why-us', label: 'Why Choose Us' },
   { href: '#location', id: 'location', label: 'Location' },
