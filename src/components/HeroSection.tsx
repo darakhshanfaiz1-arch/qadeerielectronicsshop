@@ -27,8 +27,9 @@ const HeroSection = () => {
     const onScroll = () => {
       if (!imgRef.current) return;
       const y = Math.min(window.scrollY, 700);
-      imgRef.current.style.transform = `scale(1.08) translate3d(0, ${y * 0.12}px, 0)`;
+      imgRef.current.style.transform = `translate3d(0, ${y * 0.12}px, 0)`;
     };
+
 
     window.addEventListener('mousemove', onMove, { passive: true });
     window.addEventListener('scroll', onScroll, { passive: true });
