@@ -1,11 +1,12 @@
 import { Button } from '@/components/ui/button';
 import { Phone, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
-import heroImage from '@/assets/hero-store.jpg';
+import shopExterior from '@/assets/shop-exterior.jpg.asset.json';
 import { useEffect, useRef } from 'react';
 
 const HeroSection = () => {
   const layerRef = useRef<HTMLDivElement>(null);
-  const imgRef = useRef<HTMLImageElement>(null);
+  const imgRef = useRef<HTMLDivElement>(null);
+
 
   // Mouse parallax (pointer-fine only) + gentle scroll parallax
   useEffect(() => {
@@ -26,8 +27,9 @@ const HeroSection = () => {
     const onScroll = () => {
       if (!imgRef.current) return;
       const y = Math.min(window.scrollY, 700);
-      imgRef.current.style.transform = `scale(1.08) translate3d(0, ${y * 0.12}px, 0)`;
+      imgRef.current.style.transform = `translate3d(0, ${y * 0.12}px, 0)`;
     };
+
 
     window.addEventListener('mousemove', onMove, { passive: true });
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -50,18 +52,21 @@ const HeroSection = () => {
       className="noise-overlay relative flex min-h-[100svh] items-center overflow-hidden pt-24 md:pt-28"
     >
       {/* Cinematic backdrop */}
-      <div className="absolute inset-0 z-0">
-        <img
-          ref={imgRef}
-          src={heroImage}
-          alt="Interior of the Qadeeri Electronics showroom in Karachi"
-          {...{ fetchpriority: "high" }}
-          decoding="async"
-          className="h-full w-full scale-[1.08] object-cover will-change-transform"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/78 to-foreground/25" />
+      <div className="absolute inset-0 z-0 overflow-hidden">
+        <div ref={imgRef} className="h-full w-full will-change-transform">
+          <img
+            src={shopExterior.url}
+            alt="Qadeeri Electronics shop exterior on Main Malir Tanki Road, Karachi"
+            {...{ fetchpriority: 'high' }}
+            decoding="async"
+            className="h-full w-full animate-ken-burns object-cover motion-reduce:animate-none"
+          />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-r from-foreground/85 via-foreground/60 to-foreground/25" />
         <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 via-transparent to-foreground/30" />
+
       </div>
+
 
       {/* Animated glow + floating decorative elements */}
       <div ref={layerRef} className="pointer-events-none absolute inset-0 z-[1] will-change-transform">
@@ -73,7 +78,8 @@ const HeroSection = () => {
       </div>
 
       <div className="container relative z-10 mx-auto px-4">
-        <div className="max-w-3xl">
+        <div className="max-w-3xl animate-fade-in rounded-3xl border border-background/15 bg-foreground/25 p-6 shadow-elegant backdrop-blur-xl sm:p-9 md:p-11">
+
           <div className="glass-dark mb-7 inline-flex animate-blur-in items-center gap-2 rounded-full px-4 py-2 text-background">
             <MapPin className="h-4 w-4 text-secondary" />
             <span className="text-xs font-medium tracking-[0.14em] uppercase">
