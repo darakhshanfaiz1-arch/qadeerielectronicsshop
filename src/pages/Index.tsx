@@ -22,6 +22,8 @@ const Index = () => {
       <main>
         <HeroSection />
         <AboutSection />
+        <StoreSection />
+
         <ProductsSection />
         <BrandsSection />
         <WhyChooseUsSection />
