@@ -108,6 +108,11 @@ export default {
   			'shimmer': {
   				'0%': { transform: 'translateX(-120%)' },
   				'100%': { transform: 'translateX(220%)' }
+  			},
+  			'ken-burns': {
+  				'0%': { transform: 'scale(1.06) translate3d(0,0,0)' },
+  				'50%': { transform: 'scale(1.16) translate3d(-1.5%,-1.5%,0)' },
+  				'100%': { transform: 'scale(1.06) translate3d(0,0,0)' }
   			}
   		},
   		animation: {
@@ -121,8 +126,10 @@ export default {
   			'reveal-up': 'reveal-up 0.9s cubic-bezier(0.22,1,0.36,1) both',
   			'blur-in': 'blur-in 1s cubic-bezier(0.22,1,0.36,1) both',
   			'scroll-hint': 'scroll-hint 2s ease-in-out infinite',
-  			'shimmer': 'shimmer 2.4s ease-in-out infinite'
+  			'shimmer': 'shimmer 2.4s ease-in-out infinite',
+  			'ken-burns': 'ken-burns 26s ease-in-out infinite'
   		},
+
 
   		fontFamily: {
   			sans: [
