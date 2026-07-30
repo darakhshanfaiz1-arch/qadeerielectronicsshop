@@ -1,6 +1,8 @@
 import Header from '@/components/Header';
 import HeroSection from '@/components/HeroSection';
 import AboutSection from '@/components/AboutSection';
+import StoreSection from '@/components/StoreSection';
+
 import ProductsSection from '@/components/ProductsSection';
 import BrandsSection from '@/components/BrandsSection';
 import WhyChooseUsSection from '@/components/WhyChooseUsSection';
