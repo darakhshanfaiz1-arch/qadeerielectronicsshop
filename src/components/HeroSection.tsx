@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { Phone, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
+import { Phone, MapPin, ArrowRight, ShieldCheck, MessageCircle } from 'lucide-react';
 import storefront from '@/assets/storefront.jpg.asset.json';
 import { useEffect, useRef } from 'react';
 
