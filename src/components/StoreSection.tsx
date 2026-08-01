@@ -1,17 +1,17 @@
 import Reveal from './Reveal';
 import TiltCard from './TiltCard';
-import shopExterior from '@/assets/shop-exterior.jpg.asset.json';
-import shopInterior from '@/assets/shop-interior.jpg.asset.json';
+import storefront from '@/assets/storefront.jpg.asset.json';
+import showroom from '@/assets/showroom.jpg.asset.json';
 
 const photos = [
   {
-    src: shopExterior.url,
+    src: storefront.url,
     alt: 'Qadeeri Electronics storefront on Main Malir Tanki Road, Karachi',
     caption: 'Our Storefront',
     text: 'Easy to spot on Main Malir Tanki Road — Glam Gas, SK Fans and Tamoor signage above the shop.',
   },
   {
-    src: shopInterior.url,
+    src: showroom.url,
     alt: 'Built-in ovens and cooktops displayed inside the Qadeeri Electronics showroom',
     caption: 'Inside the Showroom',
     text: 'Built-in ovens, hobs and cooktops from Glam Gas, Canon and Super Asia on live display.',

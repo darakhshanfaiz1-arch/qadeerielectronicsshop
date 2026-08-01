@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Phone, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
-import shopExterior from '@/assets/shop-exterior.jpg.asset.json';
+import storefront from '@/assets/storefront.jpg.asset.json';
 import { useEffect, useRef } from 'react';
 
 const HeroSection = () => {
@@ -55,7 +55,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <div ref={imgRef} className="h-full w-full will-change-transform">
           <img
-            src={shopExterior.url}
+            src={storefront.url}
             alt="Qadeeri Electronics shop exterior on Main Malir Tanki Road, Karachi"
             {...{ fetchpriority: 'high' }}
             decoding="async"
