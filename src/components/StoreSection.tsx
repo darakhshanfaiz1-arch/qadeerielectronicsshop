@@ -14,7 +14,7 @@ const photos = [
     src: showroom.url,
     alt: 'Built-in ovens and cooktops displayed inside the Qadeeri Electronics showroom',
     caption: 'Inside the Showroom',
-    text: 'Built-in ovens, hobs and cooktops from Glam Gas, Canon and Super Asia on live display.',
+    text: 'Cooking ranges, built-in ovens, hobs and kitchen chimneys from Glam Gas, Canon and more on live display.',
   },
 ];
 
