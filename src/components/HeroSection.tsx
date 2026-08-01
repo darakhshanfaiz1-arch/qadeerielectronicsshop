@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
-import { Phone, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
-import shopExterior from '@/assets/shop-exterior.jpg.asset.json';
+import { MapPin, ArrowRight, ShieldCheck, MessageCircle } from 'lucide-react';
+import storefront from '@/assets/storefront.jpg.asset.json';
 import { useEffect, useRef } from 'react';
 
 const HeroSection = () => {
@@ -55,7 +55,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <div ref={imgRef} className="h-full w-full will-change-transform">
           <img
-            src={shopExterior.url}
+            src={storefront.url}
             alt="Qadeeri Electronics shop exterior on Main Malir Tanki Road, Karachi"
             {...{ fetchpriority: 'high' }}
             decoding="async"
@@ -100,7 +100,7 @@ const HeroSection = () => {
             Karachi trusts.
           </p>
 
-          <div className="mb-12 flex animate-blur-in flex-col gap-4 [animation-delay:520ms] sm:flex-row">
+          <div className="mb-6 flex animate-blur-in flex-col gap-4 [animation-delay:520ms] sm:flex-row">
             <Button
               size="lg"
               variant="secondary"
@@ -118,12 +118,30 @@ const HeroSection = () => {
               asChild
               className="glass-dark h-13 rounded-full border-background/40 px-7 text-base text-background transition-all duration-300 hover:scale-[1.03] hover:bg-background hover:text-foreground"
             >
-              <a href="tel:+923159210046" className="group gap-2">
-                <Phone className="h-5 w-5 transition-transform duration-300 group-hover:rotate-12" />
-                Call 0315-9210046
+              <a href="https://wa.me/923452733796" target="_blank" rel="noopener noreferrer" className="group gap-2">
+                <MessageCircle className="h-5 w-5 transition-transform duration-300 group-hover:rotate-12" />
+                WhatsApp Us
               </a>
             </Button>
           </div>
+
+          <p className="mb-10 animate-blur-in text-sm text-background/75 [animation-delay:580ms]">
+            For an instant reply, send us a WhatsApp message on{' '}
+            <a
+              href="https://wa.me/923452733796"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-secondary underline-offset-4 hover:underline"
+            >
+              0345-2733796
+            </a>{' '}
+            — or call{' '}
+            <a href="tel:+923159210046" className="font-semibold text-secondary underline-offset-4 hover:underline">
+              0315-9210046
+            </a>
+            .
+          </p>
+
 
           <div className="flex animate-blur-in flex-wrap items-center gap-x-7 gap-y-3 text-background/80 [animation-delay:640ms]">
             {highlights.map((h) => (
