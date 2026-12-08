@@ -1,7 +1,6 @@
 import { Phone, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useEffect, useState } from 'react';
-import logoAsset from '@/assets/qadeeri-logo.png.asset.json';
 import { useActiveSection } from '@/hooks/use-active-section';
 
 const navLinks = [
@@ -37,7 +36,7 @@ const Header = () => {
         <div className={`flex items-center justify-between transition-all duration-500 ${scrolled ? 'h-16' : 'h-20 md:h-24'}`}>
           <a href="#home" className="group flex items-center gap-2" aria-label="Qadeeri Electronics home">
             <img
-              src={logoAsset.url}
+              src="/favicon.png"
               alt="Qadeeri Electronics logo"
               className={`w-auto transition-all duration-500 group-hover:scale-105 ${scrolled ? 'h-10' : 'h-11 md:h-14'}`}
             />

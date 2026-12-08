@@ -1,0 +1,1 @@
+Keep site imagery in repository-tracked `src/assets` imports or `public/` files so Vite production builds remain portable to independent static hosts.

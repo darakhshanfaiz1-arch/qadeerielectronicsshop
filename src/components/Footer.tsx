@@ -1,6 +1,5 @@
 import { MapPin, Phone, MessageCircle, Mail, Facebook, Instagram, Wrench, Truck, ShieldCheck, Headphones, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import logoAsset from '@/assets/qadeeri-logo.png.asset.json';
 
 const TikTokIcon = ({ className = '' }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
@@ -53,7 +52,7 @@ const Footer = () => {
           <div className="animate-fade-in">
             <Link to="/" className="group inline-flex items-center gap-3">
               <div className="relative rounded-md bg-background/95 p-2 transition-transform duration-500 group-hover:scale-105">
-                <img src={logoAsset.url} alt="Qadeeri Electronics" className="h-12 w-auto" />
+                <img src="/favicon.png" alt="Qadeeri Electronics" className="h-12 w-auto" />
               </div>
             </Link>
             <p className="mt-3 text-[11px] uppercase tracking-[0.25em] text-background/60">Trusted since day one</p>
